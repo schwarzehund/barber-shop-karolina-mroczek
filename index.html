@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barber Shop Karolina Mroczek — Strzyżenie · Broda · Stylizacja</title>
+  <meta name="description" content="Barber Shop Karolina Mroczek — męskie strzyżenie, pielęgnacja brody i golenie brzytwą. Precyzyjne rzemiosło w kameralnej atmosferze. Umów wizytę online." />
+  <meta property="og:title" content="Barber Shop Karolina Mroczek" />
+  <meta property="og:description" content="Męskie strzyżenie, broda i golenie brzytwą. Precyzyjne rzemiosło w kameralnej atmosferze." />
+  <meta property="og:type" content="business.business" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink:    '#14110F',
+            coal:   '#1C1815',
+            cream:  '#F5F1EA',
+            sand:   '#E9E1D4',
+            gold:   '#C9A24B',
+            'gold-soft': '#D9BC7E',
+            muted:  '#6F665C',
+          },
+          fontFamily: {
+            serif:   ['"Playfair Display"', 'serif'],
+            sans:    ['Montserrat', 'sans-serif'],
+            display: ['"Bebas Neue"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body class="bg-cream text-ink font-sans antialiased">
+
+  <!-- Skip link -->
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[60] focus:bg-ink focus:text-cream focus:px-4 focus:py-2 focus:rounded">Przejdź do treści</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <nav class="mx-auto max-w-7xl px-5 sm:px-8" aria-label="Główna nawigacja">
+      <div class="mt-4 flex items-center justify-between rounded-2xl border border-white/10 bg-ink/80 px-5 py-3 backdrop-blur-md shadow-lg shadow-black/20">
+        <a href="#hero" class="flex items-center gap-3 group" aria-label="Strona główna — Barber Shop Karolina Mroczek">
+          <span class="grid h-9 w-9 place-items-center rounded-full border border-gold/60 text-gold font-display text-lg leading-none">KM</span>
+          <span class="hidden sm:block leading-tight">
+            <span class="block font-serif text-cream text-sm tracking-wide">Karolina Mroczek</span>
+            <span class="block text-[10px] uppercase tracking-[0.3em] text-gold/80">Barber Shop</span>
+          </span>
+        </a>
+
+        <ul class="hidden md:flex items-center gap-8 text-sm text-cream/80">
+          <li><a href="#uslugi" class="transition-colors duration-200 hover:text-gold">Usługi</a></li>
+          <li><a href="#o-nas" class="transition-colors duration-200 hover:text-gold">O nas</a></li>
+          <li><a href="#galeria" class="transition-colors duration-200 hover:text-gold">Galeria</a></li>
+          <li><a href="#opinie" class="transition-colors duration-200 hover:text-gold">Opinie</a></li>
+          <li><a href="#kontakt" class="transition-colors duration-200 hover:text-gold">Kontakt</a></li>
+        </ul>
+
+        <a href="#kontakt" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-ink transition-colors duration-200 hover:bg-gold-soft cursor-pointer">
+          Umów wizytę
+        </a>
+
+        <button id="menuBtn" class="md:hidden grid h-10 w-10 place-items-center rounded-lg text-cream hover:bg-white/10 transition-colors cursor-pointer" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" /></svg>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="md:hidden hidden mt-2 rounded-2xl border border-white/10 bg-ink/95 backdrop-blur-md px-5 py-4 shadow-lg">
+        <ul class="flex flex-col gap-1 text-cream/85">
+          <li><a href="#uslugi" class="block rounded-lg px-3 py-2.5 hover:bg-white/5 hover:text-gold transition-colors">Usługi</a></li>
+          <li><a href="#o-nas" class="block rounded-lg px-3 py-2.5 hover:bg-white/5 hover:text-gold transition-colors">O nas</a></li>
+          <li><a href="#galeria" class="block rounded-lg px-3 py-2.5 hover:bg-white/5 hover:text-gold transition-colors">Galeria</a></li>
+          <li><a href="#opinie" class="block rounded-lg px-3 py-2.5 hover:bg-white/5 hover:text-gold transition-colors">Opinie</a></li>
+          <li><a href="#kontakt" class="block rounded-lg px-3 py-2.5 hover:bg-white/5 hover:text-gold transition-colors">Kontakt</a></li>
+        </ul>
+        <a href="#kontakt" class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-5 py-3 text-sm font-semibold text-ink hover:bg-gold-soft transition-colors cursor-pointer">Umów wizytę</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden bg-ink">
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2000&q=80"
+             alt="Wnętrze barber shopu — fotel barberski i stylowa atmosfera" class="h-full w-full object-cover opacity-40" />
+        <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/40"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-ink/80 to-transparent"></div>
+      </div>
+
+      <div class="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 w-full pt-32 pb-20">
+        <div class="max-w-2xl reveal">
+          <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.35em] text-gold">
+            <span class="h-px w-8 bg-gold"></span> Barber Shop · Tarnów
+          </span>
+          <h1 class="mt-6 font-serif text-cream text-5xl sm:text-6xl lg:text-7xl leading-[1.05]">
+            Precyzja, styl i&nbsp;<span class="text-gold">dobre rzemiosło</span>.
+          </h1>
+          <p class="mt-6 text-lg text-cream/75 max-w-xl leading-relaxed">
+            Męskie strzyżenie, pielęgnacja brody i klasyczne golenie brzytwą. W kameralnej atmosferze zadbamy o Twój wygląd od pierwszego cięcia do ostatniego detalu.
+          </p>
+
+          <div class="mt-9 flex flex-col sm:flex-row gap-4">
+            <a href="#kontakt" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 font-semibold text-ink transition-colors duration-200 hover:bg-gold-soft cursor-pointer">
+              Umów wizytę
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>
+            </a>
+            <a href="#uslugi" class="inline-flex items-center justify-center gap-2 rounded-full border border-cream/30 px-7 py-3.5 font-medium text-cream transition-colors duration-200 hover:border-gold hover:text-gold cursor-pointer">
+              Zobacz usługi
+            </a>
+          </div>
+
+          <dl class="mt-14 grid grid-cols-3 gap-6 max-w-md border-t border-white/10 pt-8">
+            <div>
+              <dt class="font-display text-4xl text-gold leading-none">8+</dt>
+              <dd class="mt-1 text-xs uppercase tracking-wider text-cream/60">Lat doświadczenia</dd>
+            </div>
+            <div>
+              <dt class="font-display text-4xl text-gold leading-none">5.0</dt>
+              <dd class="mt-1 text-xs uppercase tracking-wider text-cream/60">Ocena klientów</dd>
+            </div>
+            <div>
+              <dt class="font-display text-4xl text-gold leading-none">2K+</dt>
+              <dd class="mt-1 text-xs uppercase tracking-wider text-cream/60">Zadowolonych gości</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <a href="#uslugi" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-cream/50 hover:text-gold transition-colors animate-bounce-slow" aria-label="Przewiń w dół">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+      </a>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="uslugi" class="py-24 sm:py-32 bg-cream">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs uppercase tracking-[0.35em] text-gold">Usługi</span>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl text-ink">Co dla Ciebie zrobimy</h2>
+          <p class="mt-4 text-muted leading-relaxed">Każda wizyta zaczyna się od rozmowy o oczekiwaniach, a kończy stylizacją dopasowaną do Ciebie. Korzystamy wyłącznie ze sprawdzonych kosmetyków barberskich.</p>
+        </div>
+
+        <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- card -->
+          <article class="group reveal flex flex-col rounded-2xl border border-sand bg-white p-7 transition-all duration-300 hover:border-gold hover:shadow-xl hover:shadow-black/5">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-ink text-gold">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7.848 8.25l1.536.887M7.848 8.25a3 3 0 11-5.196-3 3 3 0 015.196 3zm1.536.887a2.165 2.165 0 011.083 1.839c.005.351.054.695.14 1.024M9.384 9.137l10.683-6.167m-9.6 7.006a2.16 2.16 0 00-1.083 1.838c-.005.352-.054.696-.14 1.025m1.223-2.863l9.6 5.546m-10.823-2.683a3 3 0 11-5.196 3 3 3 0 015.196-3zm10.823-3.86l-9.6 5.545" /></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-xl text-ink">Strzyżenie męskie</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">Klasyczne i nowoczesne fryzury, fade, mycie i stylizacja dopasowana do kształtu twarzy.</p>
+            <p class="mt-5 font-display text-2xl text-gold">od 60 zł</p>
+          </article>
+
+          <article class="group reveal flex flex-col rounded-2xl border border-sand bg-white p-7 transition-all duration-300 hover:border-gold hover:shadow-xl hover:shadow-black/5">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-ink text-gold">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-xl text-ink">Strzyżenie + broda</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">Kompletna metamorfoza — fryzura oraz modelowanie i konturowanie brody w jednej wizycie.</p>
+            <p class="mt-5 font-display text-2xl text-gold">od 90 zł</p>
+          </article>
+
+          <article class="group reveal flex flex-col rounded-2xl border border-sand bg-white p-7 transition-all duration-300 hover:border-gold hover:shadow-xl hover:shadow-black/5">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-ink text-gold">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" /></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-xl text-ink">Trymowanie brody</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">Modelowanie, skrócenie i pielęgnacja brody z ciepłym ręcznikiem i olejkami.</p>
+            <p class="mt-5 font-display text-2xl text-gold">od 45 zł</p>
+          </article>
+
+          <article class="group reveal flex flex-col rounded-2xl border border-sand bg-white p-7 transition-all duration-300 hover:border-gold hover:shadow-xl hover:shadow-black/5">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-ink text-gold">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 5.25a3 3 0 013 3m3 0a6 6 0 01-7.029 5.912c-.563-.097-1.159.026-1.563.43L10.5 17.25H9v1.5H7.5v1.5H6v1.5H3.75a.75.75 0 01-.75-.75v-1.94c0-.2.079-.39.22-.53l5.93-5.93c.404-.404.527-1 .43-1.563A6 6 0 1121.75 8.25z" /></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-xl text-ink">Golenie brzytwą</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">Tradycyjne golenie tradycyjną brzytwą z ciepłym kompresem — gładkość bez kompromisów.</p>
+            <p class="mt-5 font-display text-2xl text-gold">od 50 zł</p>
+          </article>
+
+          <article class="group reveal flex flex-col rounded-2xl border border-sand bg-white p-7 transition-all duration-300 hover:border-gold hover:shadow-xl hover:shadow-black/5">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-ink text-gold">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z" /></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-xl text-ink">Strzyżenie dziecięce</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">Spokojne, cierpliwe strzyżenie najmłodszych — pierwsza wizyta u barbera bez stresu.</p>
+            <p class="mt-5 font-display text-2xl text-gold">od 40 zł</p>
+          </article>
+
+          <article class="group reveal flex flex-col rounded-2xl border border-sand bg-white p-7 transition-all duration-300 hover:border-gold hover:shadow-xl hover:shadow-black/5">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-ink text-gold">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" /></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-xl text-ink">Stylizacja i pielęgnacja</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed flex-1">Dobór produktów do włosów i brody oraz porada, jak utrzymać efekt w domu.</p>
+            <p class="mt-5 font-display text-2xl text-gold">od 30 zł</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="o-nas" class="py-24 sm:py-32 bg-ink text-cream overflow-hidden">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal relative">
+          <div class="aspect-[4/5] overflow-hidden rounded-3xl">
+            <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1200&q=80"
+                 alt="Karolina Mroczek przy pracy w barber shopie" class="h-full w-full object-cover" loading="lazy" />
+          </div>
+          <div class="absolute -bottom-6 -right-4 sm:right-6 rounded-2xl border border-gold/40 bg-coal px-6 py-5 shadow-xl">
+            <p class="font-display text-3xl text-gold leading-none">Tarnów</p>
+            <p class="mt-1 text-xs uppercase tracking-widest text-cream/60">Twój barber w mieście</p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="text-xs uppercase tracking-[0.35em] text-gold">O nas</span>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Rzemiosło, w&nbsp;którym liczy się detal</h2>
+          <p class="mt-6 text-cream/75 leading-relaxed">
+            Barber Shop Karolina Mroczek to miejsce stworzone z pasji do męskiej stylizacji. Łączymy klasyczne barberskie techniki z nowoczesnym podejściem, a każdą wizytę traktujemy indywidualnie — bo dobra fryzura to nie szablon, lecz charakter.
+          </p>
+          <p class="mt-4 text-cream/75 leading-relaxed">
+            Stawiamy na atmosferę, w której można się zatrzymać, napić kawy i wyjść z poczuciem, że wygląd jest naprawdę dopracowany.
+          </p>
+
+          <ul class="mt-8 space-y-4">
+            <li class="flex items-start gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+              <span class="text-cream/85">Indywidualna konsultacja przy każdej wizycie</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+              <span class="text-cream/85">Profesjonalne kosmetyki barberskie</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+              <span class="text-cream/85">Kameralna, swobodna atmosfera</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="galeria" class="py-24 sm:py-32 bg-cream">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs uppercase tracking-[0.35em] text-gold">Galeria</span>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl text-ink">Nasze realizacje</h2>
+          <p class="mt-4 text-muted leading-relaxed">Kilka przykładów strzyżeń i stylizacji. Pełną galerię znajdziesz na naszym profilu na Facebooku.</p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <a href="https://www.facebook.com/BarberShopKarolinaMroczek" target="_blank" rel="noopener" class="group relative overflow-hidden rounded-2xl aspect-[3/4] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=800&q=80" alt="Klasyczne męskie strzyżenie z fade" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+            <span class="absolute inset-0 bg-ink/0 group-hover:bg-ink/30 transition-colors duration-300"></span>
+          </a>
+          <a href="https://www.facebook.com/BarberShopKarolinaMroczek" target="_blank" rel="noopener" class="group relative overflow-hidden rounded-2xl aspect-[3/4] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80" alt="Modelowanie brody u barbera" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+            <span class="absolute inset-0 bg-ink/0 group-hover:bg-ink/30 transition-colors duration-300"></span>
+          </a>
+          <a href="https://www.facebook.com/BarberShopKarolinaMroczek" target="_blank" rel="noopener" class="group relative overflow-hidden rounded-2xl aspect-[3/4] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1503443207922-dff7d543fd0e?auto=format&fit=crop&w=800&q=80" alt="Stylizacja włosów po strzyżeniu" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+            <span class="absolute inset-0 bg-ink/0 group-hover:bg-ink/30 transition-colors duration-300"></span>
+          </a>
+          <a href="https://www.facebook.com/BarberShopKarolinaMroczek" target="_blank" rel="noopener" class="group relative overflow-hidden rounded-2xl aspect-[3/4] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80" alt="Detal precyzyjnego konturowania" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+            <span class="absolute inset-0 bg-ink/0 group-hover:bg-ink/30 transition-colors duration-300"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="opinie" class="py-24 sm:py-32 bg-coal text-cream">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs uppercase tracking-[0.35em] text-gold">Opinie</span>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl">Co mówią nasi klienci</h2>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-3">
+          <figure class="reveal rounded-2xl border border-white/10 bg-ink p-7">
+            <div class="flex gap-1 text-gold" aria-label="Ocena 5 na 5">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+            </div>
+            <blockquote class="mt-5 text-cream/85 leading-relaxed">„Najlepszy barber w okolicy. Zawsze wychodzę zadowolony, a broda wygląda perfekcyjnie. Polecam każdemu!”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="grid h-10 w-10 place-items-center rounded-full bg-gold/15 font-display text-gold">MK</span>
+              <span><span class="block text-sm font-medium text-cream">Marcin K.</span><span class="block text-xs text-cream/50">Stały klient</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal rounded-2xl border border-white/10 bg-ink p-7">
+            <div class="flex gap-1 text-gold" aria-label="Ocena 5 na 5">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+            </div>
+            <blockquote class="mt-5 text-cream/85 leading-relaxed">„Profesjonalizm na najwyższym poziomie i miła atmosfera. Karolina ma świetne oko do detalu. Gorąco polecam!”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="grid h-10 w-10 place-items-center rounded-full bg-gold/15 font-display text-gold">PW</span>
+              <span><span class="block text-sm font-medium text-cream">Paweł W.</span><span class="block text-xs text-cream/50">Klient</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal rounded-2xl border border-white/10 bg-ink p-7">
+            <div class="flex gap-1 text-gold" aria-label="Ocena 5 na 5">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.05 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.957c.3.922-.755 1.688-1.539 1.118l-3.366-2.446a1 1 0 00-1.176 0l-3.366 2.446c-.784.57-1.838-.196-1.539-1.118l1.286-3.957a1 1 0 00-.363-1.118L2.075 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z" /></svg>
+            </div>
+            <blockquote class="mt-5 text-cream/85 leading-relaxed">„Pierwsza wizyta i od razu wiem, że zostaję na stałe. Świetne strzyżenie, fachowe doradztwo i rozsądne ceny.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="grid h-10 w-10 place-items-center rounded-full bg-gold/15 font-display text-gold">TJ</span>
+              <span><span class="block text-sm font-medium text-cream">Tomasz J.</span><span class="block text-xs text-cream/50">Nowy klient</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT / BOOKING ===================== -->
+    <section id="kontakt" class="py-24 sm:py-32 bg-cream">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 grid lg:grid-cols-2 gap-12">
+        <div class="reveal">
+          <span class="text-xs uppercase tracking-[0.35em] text-gold">Kontakt</span>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl text-ink">Umów wizytę</h2>
+          <p class="mt-4 text-muted leading-relaxed max-w-md">Najszybciej umówisz się telefonicznie lub przez wiadomość na Facebooku. Czekamy na Ciebie!</p>
+
+          <div class="mt-10 space-y-6">
+            <div class="flex items-start gap-4">
+              <span class="grid h-11 w-11 flex-none place-items-center rounded-xl bg-ink text-gold">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+              </span>
+              <div>
+                <p class="text-sm uppercase tracking-wider text-muted">Adres</p>
+                <p class="mt-1 text-ink font-medium">Tarnów, Polska</p>
+                <p class="text-sm text-muted">Dokładny adres znajdziesz na Facebooku</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <span class="grid h-11 w-11 flex-none place-items-center rounded-xl bg-ink text-gold">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
+              </span>
+              <div>
+                <p class="text-sm uppercase tracking-wider text-muted">Telefon</p>
+                <a href="tel:+48000000000" class="mt-1 block text-ink font-medium hover:text-gold transition-colors">+48 000 000 000</a>
+                <p class="text-sm text-muted">Zadzwoń, aby zarezerwować termin</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <span class="grid h-11 w-11 flex-none place-items-center rounded-xl bg-ink text-gold">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              </span>
+              <div>
+                <p class="text-sm uppercase tracking-wider text-muted">Godziny otwarcia</p>
+                <p class="mt-1 text-ink font-medium">Pon–Pt: 9:00 – 19:00</p>
+                <p class="text-ink font-medium">Sob: 9:00 – 15:00</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://www.facebook.com/BarberShopKarolinaMroczek" target="_blank" rel="noopener"
+             class="mt-10 inline-flex items-center gap-3 rounded-full bg-ink px-7 py-3.5 font-semibold text-cream transition-colors duration-200 hover:bg-coal cursor-pointer">
+            <svg class="h-5 w-5 text-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" /></svg>
+            Napisz na Facebooku
+          </a>
+        </div>
+
+        <!-- Contact form -->
+        <div class="reveal rounded-3xl border border-sand bg-white p-7 sm:p-9 shadow-sm">
+          <h3 class="font-serif text-2xl text-ink">Formularz rezerwacji</h3>
+          <p class="mt-2 text-sm text-muted">Zostaw dane, oddzwonimy i potwierdzimy termin.</p>
+
+          <form class="mt-7 space-y-5" novalidate>
+            <div>
+              <label for="name" class="block text-sm font-medium text-ink">Imię i nazwisko</label>
+              <input id="name" name="name" type="text" autocomplete="name" required
+                     class="mt-1.5 w-full rounded-xl border border-sand bg-cream/40 px-4 py-3 text-ink placeholder-muted/60 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/30 transition" placeholder="Jan Kowalski" />
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="phone" class="block text-sm font-medium text-ink">Telefon</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required
+                       class="mt-1.5 w-full rounded-xl border border-sand bg-cream/40 px-4 py-3 text-ink placeholder-muted/60 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/30 transition" placeholder="+48 600 000 000" />
+              </div>
+              <div>
+                <label for="service" class="block text-sm font-medium text-ink">Usługa</label>
+                <select id="service" name="service"
+                        class="mt-1.5 w-full rounded-xl border border-sand bg-cream/40 px-4 py-3 text-ink focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/30 transition cursor-pointer">
+                  <option>Strzyżenie męskie</option>
+                  <option>Strzyżenie + broda</option>
+                  <option>Trymowanie brody</option>
+                  <option>Golenie brzytwą</option>
+                  <option>Strzyżenie dziecięce</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-ink">Wiadomość (opcjonalnie)</label>
+              <textarea id="message" name="message" rows="4"
+                        class="mt-1.5 w-full rounded-xl border border-sand bg-cream/40 px-4 py-3 text-ink placeholder-muted/60 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/30 transition resize-none" placeholder="Preferowany termin, dodatkowe informacje…"></textarea>
+            </div>
+            <button id="submitBtn" type="submit"
+                    class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 font-semibold text-ink transition-colors duration-200 hover:bg-gold-soft disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer">
+              Wyślij zgłoszenie
+            </button>
+            <p id="formNote" class="hidden text-center text-sm text-green-700" role="status">Dziękujemy! To wersja demonstracyjna — skontaktuj się z nami telefonicznie lub na Facebooku.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-ink text-cream">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 py-14">
+      <div class="grid gap-10 md:grid-cols-3">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="grid h-10 w-10 place-items-center rounded-full border border-gold/60 text-gold font-display text-lg leading-none">KM</span>
+            <span class="leading-tight">
+              <span class="block font-serif text-cream">Karolina Mroczek</span>
+              <span class="block text-[10px] uppercase tracking-[0.3em] text-gold/80">Barber Shop</span>
+            </span>
+          </div>
+          <p class="mt-5 text-sm text-cream/60 max-w-xs leading-relaxed">Męskie strzyżenie, broda i golenie brzytwą. Precyzyjne rzemiosło w kameralnej atmosferze.</p>
+        </div>
+
+        <div>
+          <p class="text-xs uppercase tracking-[0.3em] text-gold/80">Nawigacja</p>
+          <ul class="mt-5 space-y-3 text-sm text-cream/70">
+            <li><a href="#uslugi" class="hover:text-gold transition-colors">Usługi</a></li>
+            <li><a href="#o-nas" class="hover:text-gold transition-colors">O nas</a></li>
+            <li><a href="#galeria" class="hover:text-gold transition-colors">Galeria</a></li>
+            <li><a href="#opinie" class="hover:text-gold transition-colors">Opinie</a></li>
+            <li><a href="#kontakt" class="hover:text-gold transition-colors">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs uppercase tracking-[0.3em] text-gold/80">Znajdź nas</p>
+          <a href="https://www.facebook.com/BarberShopKarolinaMroczek" target="_blank" rel="noopener"
+             class="mt-5 inline-flex items-center gap-3 text-sm text-cream/70 hover:text-gold transition-colors group">
+            <span class="grid h-10 w-10 place-items-center rounded-full border border-white/10 group-hover:border-gold transition-colors">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" /></svg>
+            </span>
+            Barber Shop Karolina Mroczek
+          </a>
+          <p class="mt-6 text-sm text-cream/60">Pon–Pt: 9:00 – 19:00<br />Sob: 9:00 – 15:00</p>
+        </div>
+      </div>
+
+      <div class="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/50">
+        <p>© <span id="year">2026</span> Barber Shop Karolina Mroczek. Wszelkie prawa zastrzeżone.</p>
+        <p>Projekt strony — wersja demonstracyjna</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
