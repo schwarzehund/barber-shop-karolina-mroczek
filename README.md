@@ -41,18 +41,26 @@ barber-shop-karolina-mroczek/
 6. **Kontakt** — dane, godziny, formularz rezerwacji (demo)
 7. **Stopka** — nawigacja + Facebook
 
-## Do uzupełnienia (dane realne)
+## Dane kontaktowe (aktualne)
 
-Treści są przykładowe (placeholdery). Przed publikacją podmień:
+- **Adres:** ul. Orla 34B, 59-300 Lubin, Polska
+- **Telefon:** 730 930 205
+- **E-mail:** barber.karolina.mroczek@gmail.com
+- **Facebook:** <https://www.facebook.com/BarberShopKarolinaMroczek>
 
-- **Telefon** — `index.html`, szukaj `+48 000 000 000` (oraz `tel:+48000000000`)
-- **Adres** — sekcja „Kontakt"
+## Wdrożenie (deploy)
+
+- **Live:** <https://barber-karolina-mroczek.netlify.app>
+- **Auto-deploy:** każdy `git push` do gałęzi `main` uruchamia GitHub Actions
+  (`.github/workflows/deploy.yml`), który publikuje stronę na Netlify.
+- Sekrety repo: `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID`.
+
+## Do uzupełnienia
+
 - **Zdjęcia** — obecnie z Unsplash; podmień na własne (`assets/`)
 - **Opinie / statystyki** — wstaw prawdziwe
-- **Formularz** — podłącz backend lub usługę (Formspree / Netlify Forms)
-
-Link do profilu Facebook jest już ustawiony:
-<https://www.facebook.com/BarberShopKarolinaMroczek>
+- **Formularz** — demo; na Netlify dodaj `data-netlify="true"` do `<form>`,
+  by zgłoszenia trafiały do *Forms*, lub podłącz Formspree.
 
 ## Dostępność i jakość
 
